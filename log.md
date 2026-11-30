@@ -1,3 +1,3 @@
-WIB: Monday, 30 November 2026 18.00.01 UTC
-WITA: Monday, 30 November 2026 19.00.01 UTC
-WIT: Monday, 30 November 2026 20.00.01 UTC
+WIB: Tuesday, 01 December 2026 06.59.42 UTC
+WITA: Tuesday, 01 December 2026 07.59.42 UTC
+WIT: Tuesday, 01 December 2026 08.59.42 UTC
